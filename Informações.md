@@ -56,7 +56,9 @@ _Mas por que não utilizar medidas absolutas? As unidades absolutas como px (pix
 4. **Percentual (%):** A unidade cento é muito parecido com a unidade "em", salvo algumas diferenças fundamentais. Em primeiro lugar, o font-size atual é igual a _100%_ (ou seja, _12_ pontos = _100%_). _Ao usar o aparelho por cento, o seu texto permanece totalmente escalável para dispositivos móveis e para a acessibilidade._
 
 
-**Observação** _o Pixel base usado como padrão é 16px (pixel base ou pixel pai)_.
+**_Tabela e Equivalências_**
+
+_Abaixo você pode ver uma tabela equivalente as medidas e seus valores aproximados, pois tudo depende do Navegador utilizado e também do Sistema Operacional:_
 
 ![Exemplo](http://i59.tinypic.com/21bjbs9.jpg)
 
