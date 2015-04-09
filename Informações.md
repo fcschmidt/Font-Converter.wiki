@@ -13,9 +13,9 @@ O formato para declarar o valor de uma unidade de medida CSS é um número com o
 Algumas das propriedades CSS permitem que sejam declarados valores negativos para unidades de medida. A adoção de valores negativos podem complicar a formatação do elemento e devem ser usados com cautela. Se valores negativos não forem suportados pela aplicação de usuário, eles serão convertidos para o valor mais próximo suportado (e isso pode tornar-se desastroso para um layout).Veja abaixo as unidades disponíveis:
 
 
-### Unidade de Comprimento
+### Unidades de Comprimento
 
-**Unidade Relativa**
+**Unidades Relativas**
 * em
 * ex
 
@@ -23,7 +23,7 @@ _as unidades relativas são referenciadas a outras unidades._
 
 **Unidade relativa** - é aquela tomada em relação a uma outra medida. Folhas de estilos em Cascata que usam unidades de comprimento são mais apropriadas para ajustes de uso em diferentes tipos de mídia(p. ex., de uma tela de monitor para uma impressora laser).
 
-**Unidade Absoluta**
+**Unidades Absolutas**
 * pt - point:1/72 in;
 * pc - pica: 12 points ou 1/6 in;
 * mm - milímetro: 1/10 cm;
